@@ -18,6 +18,8 @@ Beispiele:
   python plot_bids_physio_to_physio_dir_v2.py /path/to/rawdata --force-extract
 """
 
+#stay hydrated boyz!
+
 import argparse
 import gzip
 import json
