@@ -1,0 +1,11 @@
+{
+  "ignore": [
+    {"code": "SIDECAR_KEY_RECOMMENDED"},
+    {"code": "JSON_KEY_RECOMMENDED"},
+    {"code": "TOO_FEW_AUTHORS"}
+  ],
+  "warning": [
+    {"code": "EVENTS_TSV_MISSING"},
+    {"code": "PARTICIPANT_ID_MISMATCH"}
+  ]
+}
